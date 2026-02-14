@@ -1,0 +1,70 @@
+body {
+  margin: 0;
+  font-family: 'Segoe UI', sans-serif;
+  text-align: center;
+}
+
+.pink-bg {
+  background: #ffb6c1;
+  min-height: 100vh;
+}
+
+.card {
+  background: #fff;
+  width: 320px;
+  padding: 30px;
+  border-radius: 20px;
+  margin: 100px auto;
+}
+
+.buttons button {
+  padding: 15px 25px;
+  font-size: 18px;
+  margin: 10px;
+  border: none;
+  border-radius: 10px;
+  cursor: pointer;
+}
+
+#yesBtn {
+  background: hotpink;
+  color: white;
+}
+
+#noBtn {
+  background: gray;
+  color: white;
+  position: relative;
+}
+
+.gifts-container {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+  gap: 20px;
+  padding: 30px;
+}
+
+.gift {
+  background: purple;
+  color: white;
+  padding: 40px;
+  border-radius: 25px;
+  font-size: 22px;
+  text-decoration: none;
+}
+
+.paper {
+  background: #f5e6b7;
+  width: 80%;
+  margin: 50px auto;
+  padding: 40px;
+  border-radius: 15px;
+  box-shadow: 0 0 20px rgba(0,0,0,0.3);
+  font-size: 20px;
+  line-height: 1.8;
+}
+
+.hearts-bg {
+  background-image: radial-gradient(hotpink 10%, transparent 11%);
+  background-size: 40px 40px;
+}
